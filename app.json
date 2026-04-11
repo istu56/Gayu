@@ -39,7 +39,7 @@
     },
     "BOT_USERNAME": {
       "description": "The username of your bot (without @)",
-      "value": "ShrutixMusicBot",
+      "value": "SukoonXRobot",
       "required": true
     },
     "UPSTREAM_REPO": {
